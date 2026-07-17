@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+
+env/
+.idea/
+.vscode/
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# PyTorch / Hugging Face artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Datasets and checkpoints
+final_datasets/
+gpt2-wikitext-finetuned/
+
+# Gradio runtime
+.gradio/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.cache/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
